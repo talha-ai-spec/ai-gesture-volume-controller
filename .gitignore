@@ -1,0 +1,22 @@
+# Python & Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Zip archives (optional)
+Volume_Project.zip
+
+# Environment & IDE
+.env
+.venv
+env/
+venv/
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
